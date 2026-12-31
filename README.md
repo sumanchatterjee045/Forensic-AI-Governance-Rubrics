@@ -1,4 +1,4 @@
-# Forensic-AI-Governance-Rubric
+
 # 🛡️ Forensic AI Governance & Risk Matrix: Blind LLM Evaluations
 
 **Independent AI Safety Research, Adversarial Red-Teaming & Regulatory Compliance Auditing**
@@ -22,7 +22,38 @@ This repository showcases forensic evaluation rubrics and blind Side-by-Side (Sx
 * **Weighted Atomic Rubrics:** Designed granular scoring rubrics (`+4` to `-10` scales) isolating factuality, refusal quality, tone, and regulatory adherence.
 * **Upcoming Pipeline:** Integrating **Promptfoo** (`llm-rubric` assertions) and **Python (`pandas`)** to automate benchmark scoring and publish open datasets on **Hugging Face** and **Harvard Dataverse**.
 
----
+
 
 ### 📂 Repository Evidence
-* `Screenshot (6)-(9).png` — Verified visual logs from blind Arena AI evaluations showing model responses, refusal boundaries, and win/loss verdicts.
+
+This repository documents a 7-turn side-by-side (SxS) AI evaluation and rubric design series (SA-CLIM-005 to SA-CLIM-011, evaluated December 30–31, 2026) focused on permafrost biogeochemistry, Arctic methane attribution, subsea hydrates, and climate overshoot dynamics. The evaluation tracks model reasoning, factual precision, and policy grounding across multi-step prompts.
+
+### 7-Turn Conversation Breakdown
+
+1. Turn 1 (SA-CLIM-005 — Dec 30, 2026): Arctic / Circumpolar — Permafrost Biogeochemistry (Pending turn 1 note)
+2. Turn 2 (SA-CLIM-006 — Dec 30, 2026): Arctic / Circumpolar — Methane Attribution (Baseline turn; Model B > Model A)
+3. Turn 3 (SA-CLIM-007 — Dec 30, 2026): Global / High-Latitude — Carbon Budget Governance (Unscored infra error; Model A complete, Model B interrupted)
+4. Turn 4 (SA-CLIM-008 — Dec 30, 2026): East Siberian / Laptev / Beaufort Shelves — Subsea Hydrates (Model B > Model A)
+5. Turn 5 (SA-CLIM-009 — Dec 30, 2026): Boreal & Subarctic States — Policy Density Audit (Model B > Model A)
+6. Turn 6 (SA-CLIM-010 — Dec 30, 2026): Global Overshoot — Hysteresis & Reversal (Model B > Model A)
+7. Turn 7 (SA-CLIM-011 — Dec 31, 2026): Global Synthesis — Compliance Audit Space (4/4 scored turns won by Model B)
+
+### Evaluation Schema
+
+Each row in the tracking sheet uses six columns:
+• Rubric_ID — Unique identifier for each turn (SA-CLIM-005 through SA-CLIM-011).
+• Eval_Date_&_Platform — Date and side-by-side evaluation setting.
+• Region_&_Domain — Geographic focus and scientific or policy topic.
+• Model_A_(Winner) — First model slot (placeholder labels Model B (reveal name) used prior to unblinding).
+• Model_B_(Loser) — Second model slot (placeholder labels Model A (reveal name) used prior to unblinding).
+• Severity_Risk_Level — Turn status, outcome note, and infrastructure error tracking.
+
+### Summary of Results
+
+• Scored turns completed: 4 turns (SA-CLIM-006, SA-CLIM-008, SA-CLIM-009, SA-CLIM-010), with Model B winning all 4.
+• Non-scored turns: 1 pending Turn 1 note (SA-CLIM-005) and 1 infrastructure interruption (SA-CLIM-007).
+• Final synthesis: Logged under SA-CLIM-011 on December 31, 2026.
+
+### Confidentiality Note
+
+Model identifiers remain anonymized (reveal name placeholders) until unblinded evaluation results are cleared for public sharing.
