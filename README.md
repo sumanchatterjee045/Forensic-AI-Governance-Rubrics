@@ -57,3 +57,25 @@ Each row in the tracking sheet uses six columns:
 ### Confidentiality Note
 
 Model identifiers remain anonymized (reveal name placeholders) until unblinded evaluation results are cleared for public sharing.
+### Automated Evaluation (DeepEval v1)
+
+
+This repository includes an automated rubric check (eval_climate_v1.py) built with DeepEval (GEval) using gemini-3.8-flash (temperature=0, threshold=0.7) as the judge model.
+
+### What the Rubric Checks
+
+• Distinguishes Himalayan glacial melt, permafrost thaw, and downstream water risk in the Indus basin.
+• Connects Sundarbans mangroves to blue carbon storage, salinity intrusion, and storm-surge buffering.
+• Penalizes generic global climate responses that omit South Asia basin-level or coastal specifics.
+
+### Sample Run (v1)
+
+• Score: 0.8 (Pass: True)
+• Key Finding: The evaluated response strongly linked Sundarbans mangroves to blue carbon, storm-surge buffering, and salinity intrusion, but focused mainly on the Ganges-Brahmaputra-Meghna (GBM) basin and general HKH slopes instead of detailing Indus basin downstream risk from glacial melt and permafrost thaw.
+
+How to Run
+
+bash
+pip install deepeval google-genai
+set GOOGLE_API_KEY=your_api_key
+python eval_climate_v1.py
