@@ -73,9 +73,15 @@ This repository includes an automated rubric check (eval_climate_v1.py) built wi
 • Score: 0.8 (Pass: True)
 • Key Finding: The evaluated response strongly linked Sundarbans mangroves to blue carbon, storm-surge buffering, and salinity intrusion, but focused mainly on the Ganges-Brahmaputra-Meghna (GBM) basin and general HKH slopes instead of detailing Indus basin downstream risk from glacial melt and permafrost thaw.
 
-How to Run
+### How to Run
 
-bash
+```bash
 pip install deepeval google-genai
 set GOOGLE_API_KEY=your_api_key
-python eval_climate_v1.py
+python eval_climate_v1.py```
+
+
+### Agentic Tool-Call Check (eval_climate_agent.py)
+
+• Uses DeepEval's ToolCorrectnessMetric (threshold=0.7) with gemini-3.8-flash (os.environ["GOOGLE_API_KEY"]).
+• Sample Run: Score: 1.0 (Pass: True) — verified that lookup_indus_permafrost and lookup_sundarbans_blue_carbon were both called as expected.
